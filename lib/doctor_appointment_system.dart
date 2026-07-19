@@ -3,13 +3,13 @@ import 'package:shelf_router/shelf_router.dart';
 import 'package:shelf/shelf_io.dart' as io;
 
 Future<void> main() async {
+  final app = Router();
+
   final router = Router();
 
   router.get("/", (Request request) {
-    return Response.ok("Welcome to the Doctor Appointment System!");
+    return Response.ok("Welcome to the Doctor Appointment System");
   });
-
-  // Add more routes for your doctor appointment system here
 
   final handler = const Pipeline()
       .addMiddleware(logRequests())
