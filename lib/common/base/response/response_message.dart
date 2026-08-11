@@ -7,4 +7,8 @@ class ResponseMessage {
   static ResponseMessage success() {
     return ResponseMessage();
   }
+
+  Map<String, dynamic> toJson() {
+    return {"code": code, "message": message};
+  }
 }
